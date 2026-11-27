@@ -35,9 +35,10 @@ article{background:var(--panel);border:1px solid var(--line);border-radius:9px;p
 
 
 /* Rodapé institucional e páginas informativas */
-.site-footer{margin-top:48px;background:#080d12;border-top:1px solid var(--line);padding:28px 0 22px}
+.site-footer{margin-top:48px;background:#080d12;border-top:1px solid var(--line);padding:28px 0 22px;text-align:center}
+.site-footer>.wrap{display:flex;flex-direction:column;align-items:center}
 .footer-brand{font-weight:900;letter-spacing:1px;color:var(--green);margin-bottom:8px}
-.footer-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin:16px 0 18px}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 24px;margin:16px auto 18px;max-width:900px}
 .footer-links button{background:none;border:0;padding:0;color:#d7e1e6;font:inherit;font-size:13px;cursor:pointer}
 .footer-links button:hover{color:var(--green);text-decoration:underline}
 .footer-copy{font-size:12px;color:#82929c}
@@ -45,6 +46,31 @@ article{background:var(--panel);border:1px solid var(--line);border-radius:9px;p
 .info-page h1{margin:8px 0 18px}.info-page h2{margin-top:26px;font-size:19px}.info-page p,.info-page li{color:#c3cdd3}.info-page .updated{font-size:12px;color:#91a2ad}
 .info-page .back{margin-bottom:18px}
 @media(max-width:600px){.footer-links{gap:12px 18px}.footer-links button{font-size:12px}}
+
+
+.contact-details{margin:24px auto;padding:22px;max-width:560px;border:1px solid var(--line);border-radius:10px;background:#0e1921;text-align:center}
+.contact-details p{margin:0 0 18px}
+.contact-details p:last-child{margin-bottom:0}
+.contact-details a{color:var(--green);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.contact-details a:hover{text-decoration:underline}
+.info-page{text-align:center}
+.info-page .back{display:block;margin:0 auto 18px}
+.info-page h2{text-align:center}
+.info-page ul{display:inline-block;text-align:left}
+
+
+.support-box{max-width:760px;width:100%;margin:10px auto 22px;padding:22px 20px;border:1px solid var(--line);border-radius:12px;background:#0e1921;text-align:center}
+.support-box h3{margin:0 0 9px;color:#fff;font-size:19px}
+.support-box p{max-width:620px;margin:0 auto 18px;color:#b9c8ce;line-height:1.65;font-size:14px}
+.support-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.support-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:10px 18px;border-radius:8px;border:1px solid #315344;font:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;transition:transform .2s ease,filter .2s ease}
+.support-button:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.whatsapp-button{background:#173d2a;color:#d9ffe6}
+.pix-button{background:#17352f;color:#b9f5d2}
+.pix-details{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px 12px;margin-top:15px;color:#aabac3;font-size:13px}
+.pix-details strong{color:#fff;letter-spacing:.4px}
+#pixFeedback{width:100%;font-size:11px;color:#8fa3ad}
+@media(max-width:520px){.support-box{padding:18px 13px}.support-actions{flex-direction:column;align-items:stretch}.support-button{width:100%}}
 
 </style>
 </head>
@@ -92,6 +118,17 @@ article{background:var(--panel);border:1px solid var(--line);border-radius:9px;p
 <button type="button" data-info="contact">Fale Conosco</button>
 <button type="button" data-info="about">Quem Somos</button>
 </div>
+
+<div class="support-box">
+  <h3>Ajude a manter o Arquivos do Desconhecido no ar</h3>
+  <p>Se você gosta das nossas matérias e quer apoiar novas pesquisas, histórias e conteúdos, sua contribuição será muito bem-vinda. Obrigado por fazer parte dessa jornada de descobertas!</p>
+  <div class="support-actions">
+    <a class="support-button whatsapp-button" href="https://wa.me/5521992178467?text=Ol%C3%A1!%20Entrei%20pelo%20site%20Arquivos%20do%20Desconhecido." target="_blank" rel="noopener noreferrer"> <span aria-hidden="true">☏</span> Fale pelo WhatsApp</a>
+    <button class="support-button pix-button" type="button" id="copyPix"> <span aria-hidden="true">♡</span> Apoiar via Pix</button>
+  </div>
+  <div class="pix-details"><span>Chave Pix</span><strong id="pixKey">121.127.587-64</strong><span id="pixFeedback" role="status" aria-live="polite">Clique em “Apoiar via Pix” para copiar a chave.</span></div>
+</div>
+
 <div class="footer-copy">© <span id="year"></span> Arquivos do Desconhecido · Conteúdo informativo e editorial.</div>
 </div></footer>
 <script>
@@ -221,11 +258,25 @@ about:{title:'Quem Somos',html:`<p>Somos um portal independente de conteúdo sob
 cookies:{title:'Política de Cookies (Brasil)',html:`<p>Esta política explica, de forma geral, como cookies e tecnologias semelhantes podem funcionar durante a navegação no Arquivos do Desconhecido.</p><h2>O que são cookies?</h2><p>Cookies são pequenos arquivos que um site ou serviço utilizado por ele pode armazenar no navegador para lembrar preferências, manter recursos funcionando ou medir o uso das páginas.</p><h2>Uso neste site</h2><p>O blog foi desenvolvido como um site estático. Não há, nesta versão, cadastro de usuários, área de comentários ou sistema próprio de login. Recursos de hospedagem, segurança, fontes, imagens incorporadas ou ferramentas de terceiros eventualmente adicionados podem utilizar tecnologias próprias, sujeitas às políticas desses fornecedores.</p><h2>Como controlar</h2><p>Você pode bloquear ou apagar cookies nas configurações do navegador. O bloqueio de determinados cookies pode afetar recursos fornecidos por terceiros.</p><h2>Atualizações</h2><p>Esta política deverá ser revisada sempre que forem adicionadas ferramentas de análise, publicidade, formulários, vídeos incorporados ou outros serviços que utilizem cookies. A data e o conteúdo devem refletir a configuração efetivamente publicada.</p><p class="updated">Texto informativo inicial. Revise-o conforme os serviços e ferramentas efetivamente ativados no site.</p>`},
 copyright:{title:'Direitos Autorais',html:`<p>Os textos originais, a identidade visual e os elementos produzidos especificamente para o Arquivos do Desconhecido são protegidos pela legislação aplicável de direitos autorais.</p><p>Fotografias, documentos, vídeos, marcas e materiais de terceiros pertencem aos respectivos titulares. Quando utilizados, devem ser identificados e creditados sempre que a origem for conhecida. A presença de um material no blog não significa que o site detenha seus direitos.</p><h2>Uso do conteúdo</h2><p>Não copie ou republice integralmente textos, imagens ou outros materiais sem autorização do titular dos direitos. Para citações, dê crédito à fonte e utilize apenas trechos compatíveis com a legislação aplicável.</p><h2>Solicitações</h2><p>Se você é titular de direitos e acredita que algum material foi utilizado indevidamente, entre em contato informando o endereço da página e a comprovação de titularidade para que a solicitação possa ser analisada.</p>`},
 terms:{title:'Termos de Uso',html:`<p>Ao acessar o Arquivos do Desconhecido, você concorda em utilizar o conteúdo de maneira lícita e respeitosa.</p><h2>Natureza do conteúdo</h2><p>O blog reúne informações históricas, notícias, testemunhos, hipóteses e relatos ufológicos. A publicação de um relato não significa confirmação de que o evento ocorreu exatamente como descrito. Representações artísticas não devem ser interpretadas como fotografias ou provas de fenômenos.</p><h2>Precisão e fontes</h2><p>Buscamos apresentar fontes e distinguir informações documentadas de alegações e especulações. Ainda assim, podem existir erros, atualizações ou divergências entre fontes. Consulte os documentos originais sempre que possível.</p><h2>Links externos</h2><p>Links para sites de terceiros são oferecidos para consulta. Não controlamos seus conteúdos, práticas de privacidade ou disponibilidade.</p><h2>Conduta</h2><p>É proibido utilizar o site para atividades ilegais, tentar comprometer seu funcionamento ou reproduzir materiais protegidos sem autorização.</p><h2>Alterações</h2><p>Estes termos podem ser atualizados quando o site ou seus recursos forem modificados. O uso continuado após a publicação de alterações representa ciência da versão atualizada.</p>`},
-contact:{title:'Fale Conosco',html:`<p>Tem uma sugestão de pauta, encontrou uma informação que merece correção ou deseja indicar um documento histórico relacionado a uma matéria?</p><p>Entre em contato com a equipe do Arquivos do Desconhecido. O endereço de e-mail ou canal oficial de atendimento será incluído aqui quando for definido pelo responsável pelo site.</p><p><strong>Importante:</strong> não envie documentos confidenciais ou dados pessoais sensíveis por canais públicos.</p><p class="updated">Canal de contato ainda não configurado.</p>`}
+contact:{title:'Fale Conosco',html:`<p>Tem uma sugestão de pauta, encontrou uma informação que merece correção ou deseja indicar um documento histórico relacionado a uma matéria? Entre em contato pelos canais abaixo.</p><div class="contact-details"><p><strong>E-mail:</strong><br><a href="mailto:Rafaelllfotografia@gmail.com">Rafaelllfotografia@gmail.com</a></p><p><strong>Telefone / WhatsApp:</strong><br><a href="https://wa.me/5521992178467" target="_blank" rel="noopener noreferrer">(21) 99217-8467</a></p></div><p class="updated">Ao entrar em contato, evite enviar documentos confidenciais ou dados pessoais sensíveis.</p>`}
 };
 function showInfo(key,addHistory=true){const item=infoContent[key];if(!item)return;home.classList.add('hidden');reader.classList.add('hidden');speciesPage.classList.add('hidden');speciesReader.classList.add('hidden');infoPage.classList.remove('hidden');infoPage.innerHTML=`<div class="info-page"><button class="back" type="button" id="infoBack">← VOLTAR AO BLOG</button><div class="eyebrow">ARQUIVOS DO DESCONHECIDO · INFORMAÇÕES</div><h1>${item.title}</h1>${item.html}</div>`;document.getElementById('infoBack').addEventListener('click',goHome);if(addHistory)history.pushState({info:key},'',`#info-${key}`);window.scrollTo(0,0)}
 document.querySelectorAll('[data-info]').forEach(b=>b.addEventListener('click',()=>showInfo(b.dataset.info)));
 
+
+const copyPixButton=document.getElementById('copyPix');
+if(copyPixButton){
+  copyPixButton.addEventListener('click',async()=>{
+    const key=document.getElementById('pixKey').textContent.trim();
+    const feedback=document.getElementById('pixFeedback');
+    try{
+      await navigator.clipboard.writeText(key);
+      feedback.textContent='Chave Pix copiada! Obrigado por apoiar o projeto.';
+    }catch(error){
+      feedback.textContent='Copie esta chave Pix: '+key;
+    }
+  });
+}
 document.getElementById('year').textContent=new Date().getFullYear();render(posts);renderSpecies();
 </script>
 </body></html>

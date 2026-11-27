@@ -1,3 +1,4 @@
-ARQUIVOS DO DESCONHECIDO — versão com rodapé institucional e páginas informativas.
-Envie index.html para o projeto Vercel existente.
-Observação: configure um e-mail/canal real na página Fale Conosco antes de divulgar o site. Revise as políticas conforme ferramentas externas efetivamente ativadas.
+ARQUIVOS DO DESCONHECIDO — ATUALIZAÇÃO DE APOIO
+
+O index.html inclui botão de WhatsApp e botão para copiar a chave Pix informada.
+Publique o index.html na raiz do projeto Vercel existente.
