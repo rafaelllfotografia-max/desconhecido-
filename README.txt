@@ -1,1 +1,1 @@
-Arquivos do Desconhecido — site estático. Publique o conteúdo desta pasta no Vercel. Mantenha index.html na raiz e a pasta images junto dele.
+Site Arquivos do Desconhecido. Para publicar no Vercel, envie index.html para a raiz do projeto.
