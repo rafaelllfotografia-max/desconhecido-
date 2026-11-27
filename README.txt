@@ -1,3 +1,1 @@
-Arquivos do Desconhecido — site estático.
-Abra index.html localmente ou publique o conteúdo desta pasta no Vercel.
-As imagens das seis categorias ficam em images/extraterrestres/. São representações artísticas de conceitos ufológicos não comprovados.
+Arquivos do Desconhecido — site estático. Publique o conteúdo desta pasta no Vercel. Mantenha index.html na raiz e a pasta images junto dele.
