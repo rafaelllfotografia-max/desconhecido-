@@ -1,0 +1,9 @@
+ARQUIVOS DO DESCONHECIDO — CONTADOR PÚBLICO
+
+1. Extraia este ZIP.
+2. No projeto existente do Vercel, substitua o index.html pelo index.html desta pasta.
+3. Publique uma nova implantação no mesmo projeto/domínio.
+
+O contador público fica no rodapé e usa o serviço CounterAPI (counterapi.com), com o namespace do domínio desconhecido-alpha.vercel.app e a chave visitas-gerais.
+O contador começa em zero na primeira utilização dessa chave. O serviço registra carregamentos de página; não é uma contagem perfeita de pessoas únicas e pode incluir robôs ou recargas.
+A contagem depende da disponibilidade do serviço externo CounterAPI.
