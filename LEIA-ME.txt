@@ -1,9 +1,10 @@
-ARQUIVOS DO DESCONHECIDO — CONTADOR PÚBLICO
+ARQUIVOS DO DESCONHECIDO — preparação para AdSense
 
-1. Extraia este ZIP.
-2. No projeto existente do Vercel, substitua o index.html pelo index.html desta pasta.
-3. Publique uma nova implantação no mesmo projeto/domínio.
+1. Envie o conteúdo desta pasta para a raiz do mesmo projeto Vercel, substituindo o index.html.
+2. Mantenha o arquivo ads.txt na raiz do domínio (https://SEU-DOMINIO/ads.txt).
+3. Depois da publicação, abra /ads.txt e confirme que o registro aparece.
+4. No AdSense, confira se o domínio está cadastrado e se o status do ads.txt foi reconhecido.
+5. Para visitantes do Espaço Econômico Europeu, Reino Unido e Suíça, configure no painel do AdSense uma CMP certificada pelo Google em Privacidade e mensagens, quando aplicável. O HTML sozinho não ativa essa configuração.
+6. Revise a política de privacidade se ativar/desativar serviços de terceiros.
 
-O contador público fica no rodapé e usa o serviço CounterAPI (counterapi.com), com o namespace do domínio desconhecido-alpha.vercel.app e a chave visitas-gerais.
-O contador começa em zero na primeira utilização dessa chave. O serviço registra carregamentos de página; não é uma contagem perfeita de pessoas únicas e pode incluir robôs ou recargas.
-A contagem depende da disponibilidade do serviço externo CounterAPI.
+O arquivo não garante aprovação no AdSense. A decisão depende da análise do Google e do conteúdo publicado.
