@@ -1,15 +1,11 @@
-ARQUIVOS DO DESCONHECIDO — NOVO LAYOUT DA PÁGINA EXTRATERRESTRES
+ARQUIVOS DO DESCONHECIDO — LAYOUT EM LISTA
 
-A página extraterrestres.html foi refeita inspirada na organização de um blog de posts em lista, como o exemplo indicado: cabeçalho e menu, manchete de abertura, matérias em sequência vertical com imagem, título, texto longo, índice lateral e links relacionados.
+Esta versão altera somente a apresentação das matérias na página principal:
+- As matérias aparecem uma abaixo da outra.
+- Cada item tem imagem à esquerda e título, resumo e link à direita em telas grandes.
+- Em celulares, a imagem fica acima do texto para manter a leitura confortável.
+- As edições do jornal continuam empilhadas na seção Notícias.
+- Mantém conteúdo, imagens incorporadas, categorias, contador, botão de idioma, rodapé e código do AdSense.
 
-As seis fichas existentes foram preservadas e ampliadas com contexto, aparência descrita e relatos associados. A imagem principal foi extraída da própria arte já usada no site. As seis imagens individuais continuam referenciadas nos mesmos caminhos originais:
-images/extraterrestres/greys.webp
-images/extraterrestres/reptilianos.webp
-images/extraterrestres/nordicos.webp
-images/extraterrestres/pleiadianos.webp
-images/extraterrestres/arcturianos.webp
-images/extraterrestres/insectoides.webp
-
-IMPORTANTE: não apague nem renomeie a pasta images/extraterrestres do projeto Vercel atual. Ela deve permanecer junto da página. Se essas imagens não estiverem no projeto, envie também os seis arquivos indicados acima.
-
-Para testar sem substituir o site inteiro, publique extraterrestres.html na raiz do projeto. Depois atualize o link "Extraterrestres" do menu para /extraterrestres.html.
+PUBLICAÇÃO:
+Substitua o index.html atual pelo index.html deste pacote no mesmo projeto Vercel e publique novamente.
