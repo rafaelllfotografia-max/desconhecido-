@@ -1,19 +1,15 @@
-ARQUIVOS DO DESCONHECIDO — VERSÃO COM PÁGINAS EDITORIAIS
+ARQUIVOS DO DESCONHECIDO — NOVO LAYOUT DA PÁGINA EXTRATERRESTRES
 
-Esta atualização mantém a página inicial, o design, as matérias, o catálogo e o contador, e acrescenta:
-- páginas HTML independentes para as seis reportagens;
-- páginas temáticas completas para Avistamentos, Casos Famosos, Extraterrestres e Notícias;
-- links de navegação e cartões com URLs rastreáveis;
-- metadados SEO e canonical;
-- sitemap.xml e robots.txt;
-- ads.txt com o publisher ID informado;
-- páginas institucionais independentes.
+A página extraterrestres.html foi refeita inspirada na organização de um blog de posts em lista, como o exemplo indicado: cabeçalho e menu, manchete de abertura, matérias em sequência vertical com imagem, título, texto longo, índice lateral e links relacionados.
 
-PUBLICAÇÃO:
-Extraia o ZIP e envie TODOS os arquivos e pastas para a raiz do mesmo projeto Vercel, substituindo a versão atual.
-Mantenha a pasta materias e todos os arquivos HTML na mesma estrutura.
+As seis fichas existentes foram preservadas e ampliadas com contexto, aparência descrita e relatos associados. A imagem principal foi extraída da própria arte já usada no site. As seis imagens individuais continuam referenciadas nos mesmos caminhos originais:
+images/extraterrestres/greys.webp
+images/extraterrestres/reptilianos.webp
+images/extraterrestres/nordicos.webp
+images/extraterrestres/pleiadianos.webp
+images/extraterrestres/arcturianos.webp
+images/extraterrestres/insectoides.webp
 
-IMPORTANTE:
-A edição não garante aprovação no AdSense. O Google reavalia o site inteiro. A política de privacidade e a CMP/consentimento precisam ser conferidos no painel do AdSense. Revise manualmente cada matéria, referências, direitos de imagem e tradução antes de pedir nova análise.
+IMPORTANTE: não apague nem renomeie a pasta images/extraterrestres do projeto Vercel atual. Ela deve permanecer junto da página. Se essas imagens não estiverem no projeto, envie também os seis arquivos indicados acima.
 
-Os links 'LER MATÉRIA' agora abrem páginas HTML independentes. O código AdSense está no início das reportagens completas e na página inicial; não foi incluído nas páginas de navegação e institucionais.
+Para testar sem substituir o site inteiro, publique extraterrestres.html na raiz do projeto. Depois atualize o link "Extraterrestres" do menu para /extraterrestres.html.
