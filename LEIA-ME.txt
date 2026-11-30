@@ -1,19 +1,19 @@
-ARQUIVOS DO DESCONHECIDO — ATUALIZAÇÃO
+ARQUIVOS DO DESCONHECIDO — VERSÃO COM PÁGINAS EDITORIAIS
 
-Esta versão mantém o conteúdo e o visual do site e prepara correções de acesso e indexação:
-
-1. Mantém o texto correto "PORTAL DE INVESTIGAÇÃO UFOLÓGICA".
-2. Mantém o código do AdSense no <head>.
-3. Inclui ads.txt na raiz com o publisher ID informado.
-4. Transforma os links institucionais do rodapé em links reais.
-5. Cria páginas independentes para Sobre, Privacidade, Política Editorial, Direitos Autorais, Termos, Contato e Quem Somos.
-6. Inclui metadados básicos, robots.txt e sitemap.xml.
-7. Mantém as matérias, o arquivo de jornais, o contador público, o botão de inglês e as categorias.
+Esta atualização mantém a página inicial, o design, as matérias, o catálogo e o contador, e acrescenta:
+- páginas HTML independentes para as seis reportagens;
+- páginas temáticas completas para Avistamentos, Casos Famosos, Extraterrestres e Notícias;
+- links de navegação e cartões com URLs rastreáveis;
+- metadados SEO e canonical;
+- sitemap.xml e robots.txt;
+- ads.txt com o publisher ID informado;
+- páginas institucionais independentes.
 
 PUBLICAÇÃO:
-Extraia todos os arquivos e envie TODOS para a raiz do mesmo projeto Vercel, mantendo os nomes e a estrutura.
-Não envie apenas o index.html: as páginas institucionais, ads.txt, robots.txt e sitemap.xml também precisam estar na raiz.
+Extraia o ZIP e envie TODOS os arquivos e pastas para a raiz do mesmo projeto Vercel, substituindo a versão atual.
+Mantenha a pasta materias e todos os arquivos HTML na mesma estrutura.
 
-IMPORTANTE SOBRE CONSENTIMENTO:
-A política de privacidade informa sobre cookies e publicidade, mas isso não substitui uma plataforma de consentimento certificada. Configure a CMP apropriada em AdSense > Privacidade e mensagens, especialmente para visitantes do Espaço Econômico Europeu, Reino Unido e Suíça.
-A aprovação do AdSense depende da revisão do Google e não pode ser garantida por esta atualização.
+IMPORTANTE:
+A edição não garante aprovação no AdSense. O Google reavalia o site inteiro. A política de privacidade e a CMP/consentimento precisam ser conferidos no painel do AdSense. Revise manualmente cada matéria, referências, direitos de imagem e tradução antes de pedir nova análise.
+
+Os links 'LER MATÉRIA' agora abrem páginas HTML independentes. O código AdSense está no início das reportagens completas e na página inicial; não foi incluído nas páginas de navegação e institucionais.
